@@ -1,4 +1,4 @@
-const SITE_ORIGIN = "https://sandrovmjunior05.github.io";
+const SITE_ORIGIN = "https://sandrovmjunior05-dev.github.io";
 const DEFAULT_MODEL = "@cf/google/gemma-4-26b-a4b-it";
 const ALLOWED_MODELS = new Set([
   "@cf/google/gemma-4-26b-a4b-it",
