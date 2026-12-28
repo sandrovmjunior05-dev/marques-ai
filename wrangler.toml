@@ -1,0 +1,6 @@
+name = "marques-ai-backend"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+
+[ai]
+binding = "AI"
